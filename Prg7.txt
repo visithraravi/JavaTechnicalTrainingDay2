@@ -1,0 +1,7 @@
+class Prg7 {
+    public boolean isPowerOfThree(int n) {
+        return n>0 &&1162261467%n==0;
+    }
+}
+//int range 1162261467 
+//the rage divide by zero the output is power of three

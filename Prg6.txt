@@ -1,0 +1,7 @@
+class Prg6{
+    public int bulbSwitch(int n) {
+        return(int)Math.sqrt(n);
+    }
+}
+//Math -predefined class.sqtr is the method
+//(int)-cinverting onr data type into another data type

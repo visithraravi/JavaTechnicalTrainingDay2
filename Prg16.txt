@@ -1,0 +1,21 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc =new Scanner(System.in);
+        System.out.println("Enter No:");
+         int no = sc.nextInt();
+         int sum=0,a,m;
+         m=no;
+         while(no>=1){
+          a=no%10;
+          sum=sum+(a*a*a);
+          no=no/10;
+         }
+         if(sum==m){
+          System.out.println("amstrong no");
+         }
+         else{
+          System.out.println("not amstrong no");
+         }        
+    }
+} 
